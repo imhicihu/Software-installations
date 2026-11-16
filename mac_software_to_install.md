@@ -210,6 +210,7 @@
 	- [MacTeX](http://www.tug.org/mactex/)
 * Translator
 	- [Deepl](https://www.deepl.com/es/app/)
+  - [EasyDict](https://github.com/tisfeng/Easydict): dictionary plus translator
 * Hard disk & pen-drives (access)
 	- [ntfstool](https://github.com/ntfstool/ntfstool/releases)
 	- [Mounty for NTFS](https://mounty.app/)
@@ -259,6 +260,7 @@
   - [meetingBar](https://apps.apple.com/us/app/meetingbar/id1532419400?ign-itscg=30200&ign-itsct=apps_box_badge): MeetingBar shows your calendar events in the status bar
   - [Warp](https://www.warp.dev/):  agentic development environment based on the Mac's system terminal
   - [Deeper](https://www.titanium-software.fr/en/deeper.html): turn on or turn off the hidden functions of the Finder, Dock, etc.
+  - 
 
 ### Legal
 
