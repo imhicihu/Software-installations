@@ -25,6 +25,7 @@
 
 #### Screen grabber
 * [Screenshoot guru](https://screenshot.guru/)
+* [ScreenshotOne](https://screenshotone.com/tools/website-screenshot/)
 
 #### Security
 * [Jotti](https://virusscan.jotti.org/en)
