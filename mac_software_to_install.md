@@ -179,6 +179,7 @@
   - [webcam](https://iriun.com/): use your phone's camera as a wireless webcam
 * Network tools
 	- [Wireshark](https://www.wireshark.org/#download): wifi analyzer
+  - [Network weather](https://www.networkweather.com/releases/): network analyzer
 * Messaging (multi-platform)
 	- [Ferdi](https://getferdi.com/download)
   - [Keybase](https://keybase.io/)
