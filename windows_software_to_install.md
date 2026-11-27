@@ -169,6 +169,7 @@
 	- [Google Meet](https://meet.google.com): virtual meetings
 * Network tools
 	- [Wireshark](https://www.wireshark.org/#download): wifi analyzer
+  - [Network weather](https://www.networkweather.com/releases/): network analyzer
 * Messaging (multi-platform)
 	- [Ferdi](https://getferdi.com/download)
   - [Keybase](https://keybase.io/)
