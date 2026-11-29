@@ -106,8 +106,9 @@
 	- [Espansoedit](https://ee.qqv.com.au/setup/download/) universal text expander based on Espanso
 * Rich text editor
 	- [Texts](http://www.texts.io/): markdown file format viewer and editor
-* Ebook manager (plus metadata editor)
-	- [Calibre](https://calibre-ebook.com/download): multi-format ebook reader, cataloguer
+* Ebook manager
+	- [Calibre](https://calibre-ebook.com/download): multi-format ebook reader, cataloguer, metadata editor
+  - [Koona Books](https://koona.app/books/): find any book in a second, read it, and send it to your e-reader
 * PDF virtual printer
 	- [doPDF](https://www.dopdf.com/download.html): virtual pdf driver 
 	- [PDFCreator](https://www.pdfforge.org/pdfcreator/download): virtual pdf driver 
