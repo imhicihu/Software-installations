@@ -120,6 +120,7 @@
 * Ebook manager (_plus_ metadata editor)
 	- [Calibre](https://calibre-ebook.com/download): multi-format ebook reader, cataloguer, searcher
 	- [thelibrarian](http://www.patisoftware.eu/Apps/theLibrarian/theLibrarian.html#theLibrarian): catalogue, organize and manage your collections of books or other kind of documents such as scientific articles
+  - [Koona Books](https://koona.app/books/): find any book in a second, read it, and send it to your e-reader
 * PDF Reader
 	- [Foxit Reader](https://www.foxitsoftware.com/downloads/#Foxit-Reader/): pdf reader
 	- [Sioyek](https://github.com/ahrm/sioyek/releases): PDF viewer designed for reading research papers and technical books
