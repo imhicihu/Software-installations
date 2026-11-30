@@ -256,16 +256,15 @@
 * Miscellaneous
 	- [Command X](https://sindresorhus.com/command-x): cut and paste files from Finder
   - [FileWorks](https://fileworks.innovative-bytes.net/): dual-pane file manager
-	- [Veusz](https://github.com/veusz/veusz/releases/): scientific plotting package
-	- [Java](https://www.java.com/es/download/): runtime to leverage apps. Please verify this [example](https://github.com/imhicihu/Software-installations/blob/master/dstretch/dstretch_(internal_use).md)
-	- [Node.js](https://nodejs.org/en/): javascript runtime
-	- [Rectangle](https://rectangleapp.com/): management of system windows
-	- [Android File Transfer Application for macOS](https://github.com/ganeshrvel/openmtp/releases)
-	- [Folding@home](https://foldingathome.org/start-folding/): fighting diseases donating processing's computer (runs in background and in non-intrusive mode)
+  - [Veusz](https://github.com/veusz/veusz/releases/): scientific plotting package
+  - [Java](https://www.java.com/es/download/): runtime to leverage apps. Please verify this [example](https://github.com/imhicihu/Software-installations/blob/master/dstretch/dstretch_(internal_use).md)
+  - [Node.js](https://nodejs.org/en/): javascript runtime
+  - [Rectangle](https://rectangleapp.com/): management of system windows
+  - [Android File Transfer Application for macOS](https://github.com/ganeshrvel/openmtp/releases)
+  - [Folding@home](https://foldingathome.org/start-folding/): fighting diseases donating processing's computer (runs in background and in non-intrusive mode)
   - [meetingBar](https://apps.apple.com/us/app/meetingbar/id1532419400?ign-itscg=30200&ign-itsct=apps_box_badge): MeetingBar shows your calendar events in the status bar
   - [Warp](https://www.warp.dev/):  agentic development environment based on the Mac's system terminal
   - [Deeper](https://www.titanium-software.fr/en/deeper.html): turn on or turn off the hidden functions of the Finder, Dock, etc.
-  - 
 
 ### Legal
 
