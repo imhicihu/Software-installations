@@ -15,7 +15,8 @@
 	- [Syncalicious](https://github.com/zenangst/Syncalicious/releases): system's preferences backup & restore
 * Firewall
 	- [LuLu](https://objective-see.com/products/lulu.html): block unknown outgoing connections, unless explicitly approved by the final user
-  - [blockr](https://twoplus11.com/blockr/): a macOS&trade; network content-filter system extension 
+  - [blockr](https://twoplus11.com/blockr/): a macOS&trade; network content-filter system extension
+  - [PureFence](https://github.com/momenbasel/purefence/releases): Free, open-source application firewall
 * Security
 	- [KnockKnock](https://objective-see.com/products/knockknock.html)
 	- [BlockBlock](https://objective-see.com/products/blockblock.html)
