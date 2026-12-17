@@ -18,7 +18,7 @@
 	- [Notepad++](https://notepad-plus-plus.org/downloads/): NotePad enhanced
 	- [Zettlr](https://www.zettlr.com/): markdown editor which integrates CSL, BibLaTeX, Pandoc and many other tools
 * Defragmenter
-	- [Defraggler](https://www.ccleaner.com/defraggler): disk drive defragmenter
+	- ~~[Defraggler](https://www.ccleaner.com/defraggler): disk drive defragmenter~~ _deprecated_
 * Recover deleted files
 	- [Recuva](https://www.ccleaner.com/recuva)
 * Personal groups, files & chat
