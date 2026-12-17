@@ -4,6 +4,7 @@
   - [Omarchy](https://github.com/basecamp/omarchy/releases)
 * Automation of installations & updates of applications
 	- [Flathub](https://flathub.org/home): easy installation from one hotspot and from the command line
+  - [kelowa](https://github.com/antwny/kelowa): open-source app store for Linux
 * Backup
 	- [Duplicati](https://github.com/duplicati/duplicati/releases): backup software with multiple options: schedule tasks, data encryption, etc.
 	- [Google Backup and sync](https://apps.apple.com/app/google-drive/id507874739): cloud-based backup tool
