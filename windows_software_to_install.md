@@ -212,7 +212,8 @@
 	- [Debotnet](https://github.com/mirinsoft/debotnet/releases): controlling Windows&trade; 10's many privacy-related settings. Requires Windows&trade; 10 including both 32-bit and 64-bit versions
   - [The PC Decrapifier](https://www.pcdecrapifier.com/): what to remove to speed up your system
   - [mole](https://github.com/tw93/Mole/tree/windows): deep clean and optimize your Windows&trade;
-  - [CrapFixer](https://github.com/builtbybel/CrapFixer/releases): Analyze your Windows&trade; System and fix it
+  - [CrapFixer](https://github.com/builtbybel/CrapFixer/releases): analyze your Windows&trade; System and fix it
+  - [Optimizer Duck](https://github.com/itsfatduck/optimizerDuck): system optimizer for Windows
 * Updater (automation)
 	- [UnigetUI](https://github.com/marticliment/UniGetUI/releases): graphical Interface for your package managers
 	- [Chocolatey GUI](https://github.com/chocolatey/ChocolateyGUI/releases/): to update software via [Chocolatey](https://chocolatey.org/) 
