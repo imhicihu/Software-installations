@@ -16,7 +16,7 @@
 * Compressors
 	- [Peazip](https://github.com/peazip/PeaZip/releases): compressor and handler of compressed files
 * Data backup
-	- [Nero Linux](http://www.nero.com/eng/downloads/previous-versions/download-linux4-update.php?vlang=en): CD/DVD/DVD/Blu-ray burning application
+	- ~~[Nero Linux](http://www.nero.com/eng/downloads/previous-versions/download-linux4-update.php?vlang=en): CD/DVD/DVD/Blu-ray burning application~~ _[deprecated](https://en.wikipedia.org/wiki/Nero_Linux)_
 	- [CDRDAO](http://cdrdao.sourceforge.net/): disk-at-once recording of audio and data CD-Rs/CD-RWs
 	- [Xfburn](https://docs.xfce.org/apps/xfburn/start): CD/DVD burning tool
 	- [X-CD-Roast](http://www.xcdroast.org/): creates ISO 9660 joliet images
